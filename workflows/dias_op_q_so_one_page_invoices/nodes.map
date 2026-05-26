@@ -1,0 +1,22 @@
+# Manifest de inyeccion para workflows/dias_op_q_so_one_page_invoices.
+# Ruta relativa a workflow/. Columnas separadas por 2+ espacios o tabs.
+
+DB Connector (#1328)\settings.xml                                                                replace
+DB Connector (#1329)\settings.xml                                                                replace
+DB Connector (#1330)\settings.xml                                                                replace
+DB Connector (#57)\settings.xml                                                                  replace
+DB Connector (#66)\settings.xml                                                                  replace
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\da (#8)\Python View _legacy_ (#3)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_da_node_8_python_view_legacy_node_3_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\da (#8)\Python View _legacy_ (#5)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_da_node_8_python_view_legacy_node_5_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\da (#8)\Python View _legacy_ (#6)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_da_node_8_python_view_legacy_node_6_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\da (#8)\Python View _legacy_ (#7)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_da_node_8_python_view_legacy_node_7_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\da (#8)\Python View _legacy_ (#8)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_da_node_8_python_view_legacy_node_8_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\da (#8)\Python View _legacy_ (#9)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_da_node_8_python_view_legacy_node_9_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\ee (#9)\Python View _legacy_ (#3)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_ee_node_9_python_view_legacy_node_3_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\ee (#9)\Python View _legacy_ (#5)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_ee_node_9_python_view_legacy_node_5_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\ee (#9)\Python View _legacy_ (#6)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_ee_node_9_python_view_legacy_node_6_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\ee (#9)\Python View _legacy_ (#7)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_ee_node_9_python_view_legacy_node_7_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\ee (#9)\Python View _legacy_ (#8)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_ee_node_9_python_view_legacy_node_8_source.py
+Metanode_ (#1320)\Component (#689)\cc (#688)\Control (#5)\ee (#9)\Python View _legacy_ (#9)\settings.xml  python      python\metanode_node_1320_component_node_689_cc_node_688_control_node_5_ee_node_9_python_view_legacy_node_9_source.py
+Send to Tableau Server (#464)\settings.xml                                                       replace
+Send to Tableau Server (#644)\settings.xml                                                       replace
