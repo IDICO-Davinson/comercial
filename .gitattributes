@@ -1,0 +1,16 @@
+* text=auto
+
+*.md text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.xml text eol=lf
+*.knime text eol=lf
+*.meta text eol=lf
+*.map text eol=lf
+*.py text eol=lf
+*.sql text eol=lf
+*.ps1 text eol=lf
+*.svg text eol=lf
+
+*.bat text eol=crlf
